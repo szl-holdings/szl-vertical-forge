@@ -35,6 +35,10 @@ for failed or malformed responses. The badge and detail panel come from the
 same response. Reachability is never represented as a domain measurement,
 authorization, deployment, or provider state.
 
+## Scope and data boundary
+
+The excerpt does not define a clinical or input-data boundary. Whether the repository is non-clinical or accepts patient data, PHI, or clinical records is UNKNOWN.
+
 ## Audited verticals
 
 killinchu · sentra · puriq · terra · lyte · counsel · finance · david-leads
@@ -59,6 +63,13 @@ in its configuration digest:
 ## Install, test, and generate
 
 The test suite also requires Node.js on PATH to parse every generated browser script.
+
+## What this is NOT
+
+- `szl-vertical-forge` is a build tool, not a runtime or provider controller.
+- Reachability is not represented as a domain measurement, authorization, deployment, or provider state.
+- `verify` never repairs mismatches; missing or changed bytes produce `INVALID` and a nonzero exit status.
+- The forge copies no proprietary implementation.
 
 ```bash
 python -m pip install --no-build-isolation -e . "pytest==8.4.2"
